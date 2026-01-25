@@ -1,3 +1,3 @@
-# Expanding Wilderness Wiki
+# Horizons Wiki
 ## [Home](https://github.com/PhoenixXGenesisLabs/ex-wi/wiki)
 ## [Mobs](https://github.com/PhoenixXGenesisLabs/ex-wi/wiki/Mobs)
